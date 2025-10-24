@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project name="TP8-Interfaces-Excepciones" default="default" basedir=".">
+    <description>Builds, tests, and runs the project TP8-Interfaces-Excepciones.</description>
+    <import file="nbproject/build-impl.xml"/>
+</project>
